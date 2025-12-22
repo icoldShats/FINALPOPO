@@ -1,4 +1,4 @@
-package restApi.api.entity;
+package com.example.demo.restApi.api.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

@@ -1,6 +1,6 @@
-package restApi.api.service;
+package com.example.demo.restApi.api.service;
 
-import restApi.api.dto.CustomerDto;
+import com.example.demo.restApi.api.dto.CustomerDto;
 import java.util.List;
 
 public interface CustomerService {

@@ -1,12 +1,12 @@
-package restApi.api.service.Impl;
+package com.example.demo.restApi.api.service.Impl;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import restApi.api.dto.ProductDto;
-import restApi.api.entity.Product;
-import restApi.api.mapper.ProductMapper;
-import restApi.api.repository.ProductRepository;
-import restApi.api.service.ProductService;
+import com.example.demo.restApi.api.dto.ProductDto;
+import com.example.demo.restApi.api.entity.Product;
+import com.example.demo.restApi.api.mapper.ProductMapper;
+import com.example.demo.restApi.api.repository.ProductRepository;
+import com.example.demo.restApi.api.service.ProductService;
 
 import java.util.List;
 

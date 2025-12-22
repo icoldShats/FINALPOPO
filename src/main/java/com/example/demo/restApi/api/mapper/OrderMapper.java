@@ -1,8 +1,8 @@
-package restApi.api.mapper;
+package com.example.demo.restApi.api.mapper;
 
 import org.mapstruct.Mapper;
-import restApi.api.dto.OrderDto;
-import restApi.api.entity.Order;
+import com.example.demo.restApi.api.dto.OrderDto;
+import com.example.demo.restApi.api.entity.Order;
 
 @Mapper(componentModel = "spring")
 public interface OrderMapper {

@@ -1,4 +1,4 @@
-package restApi.api.dto;
+package com.example.demo.restApi.api.dto;
 
 import lombok.Getter;
 import lombok.Setter;

@@ -1,9 +1,12 @@
-package restApi.api.controller;
+package com.example.demo.restApi.api.controller;
+
+
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
-import restApi.api.dto.CustomerDto;
-import restApi.api.service.CustomerService;
+import com.example.demo.restApi.api.dto.CustomerDto;
+import com.example.demo.restApi.api.service.CustomerService;
+
 
 import java.util.List;
 
