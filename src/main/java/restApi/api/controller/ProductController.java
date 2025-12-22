@@ -3,7 +3,6 @@ package restApi.api.controller;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 import restApi.api.dto.ProductDto;
-import restApi.api.entity.Product;
 import restApi.api.service.ProductService;
 
 import java.util.List;
@@ -17,16 +16,21 @@ public class ProductController {
 
     @GetMapping
     public List<ProductDto> getAll() {
-        return productService.findAll();
+        return productService.getAll();
     }
 
     @GetMapping("/{id}")
     public ProductDto getById(@PathVariable Long id) {
-        return productService.findById(id);
+        return productService.getById(id);
     }
 
     @PostMapping
-    public ProductDto create(@RequestBody Product product) {
-        return productService.save(product);
+    public ProductDto create(@RequestBody ProductDto dto) {
+        return productService.create(dto);
+    }
+
+    @DeleteMapping("/{id}")
+    public void delete(@PathVariable Long id) {
+        productService.delete(id);
     }
 }
