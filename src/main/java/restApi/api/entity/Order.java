@@ -8,9 +8,9 @@ import java.time.LocalDate;
 import java.util.Set;
 
 @Entity
-@Table(name = "orders")
 @Getter
 @Setter
+@Table(name = "orders")
 public class Order {
 
     @Id

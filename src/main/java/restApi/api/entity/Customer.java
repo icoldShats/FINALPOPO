@@ -7,9 +7,9 @@ import lombok.Setter;
 import java.util.List;
 
 @Entity
-@Table(name = "customers")
 @Getter
 @Setter
+@Table(name = "customers")
 public class Customer {
 
     @Id
