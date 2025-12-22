@@ -1,0 +1,45 @@
+package restApi.api.service.Impl;
+
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+import restApi.api.dto.CustomerDto;
+import restApi.api.entity.Customer;
+import restApi.api.mapper.CustomerMapper;
+import restApi.api.repository.CustomerRepository;
+import restApi.api.service.CustomerService;
+
+import java.util.List;
+
+@Service
+@RequiredArgsConstructor
+public class CustomerServiceImpl implements CustomerService {
+
+    private final CustomerRepository customerRepository;
+    private final CustomerMapper customerMapper;
+
+    @Override
+    public CustomerDto create(CustomerDto dto) {
+        Customer customer = customerMapper.toEntity(dto);
+        return customerMapper.toDto(customerRepository.save(customer));
+    }
+
+    @Override
+    public List<CustomerDto> getAll() {
+        return customerRepository.findAll()
+                .stream()
+                .map(customerMapper::toDto)
+                .toList();
+    }
+
+    @Override
+    public CustomerDto getById(Long id) {
+        return customerRepository.findById(id)
+                .map(customerMapper::toDto)
+                .orElse(null);
+    }
+
+    @Override
+    public void delete(Long id) {
+        customerRepository.deleteById(id);
+    }
+}
