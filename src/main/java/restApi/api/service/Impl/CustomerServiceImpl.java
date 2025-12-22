@@ -35,7 +35,7 @@ public class CustomerServiceImpl implements CustomerService {
     public CustomerDto getById(Long id) {
         return customerRepository.findById(id)
                 .map(customerMapper::toDto)
-                .orElse(null);
+                .orElseThrow(() -> new RuntimeException("Customer not found"));
     }
 
     @Override

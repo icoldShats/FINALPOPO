@@ -35,7 +35,7 @@ public class OrderServiceImpl implements OrderService {
     public OrderDto getById(Long id) {
         return orderRepository.findById(id)
                 .map(orderMapper::toDto)
-                .orElse(null);
+                .orElseThrow(() -> new RuntimeException("Order not found"));
     }
 
     @Override
