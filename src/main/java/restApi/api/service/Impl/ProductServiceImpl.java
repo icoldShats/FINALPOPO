@@ -35,7 +35,7 @@ public class ProductServiceImpl implements ProductService {
     public ProductDto getById(Long id) {
         return productRepository.findById(id)
                 .map(productMapper::toDto)
-                .orElse(null);
+                .orElseThrow(() -> new RuntimeException("Product not found"));
     }
 
     @Override
