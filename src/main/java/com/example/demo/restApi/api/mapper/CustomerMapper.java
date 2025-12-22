@@ -1,7 +1,7 @@
-package restApi.api.mapper;
+package com.example.demo.restApi.api.mapper;
 
-import restApi.api.dto.CustomerDto;
-import restApi.api.entity.Customer;
+import com.example.demo.restApi.api.dto.CustomerDto;
+import com.example.demo.restApi.api.entity.Customer;
 
 
 import org.mapstruct.Mapper;
