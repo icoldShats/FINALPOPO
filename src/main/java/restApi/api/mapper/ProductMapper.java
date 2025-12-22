@@ -1,18 +1,13 @@
 package restApi.api.mapper;
 
+import org.mapstruct.Mapper;
 import restApi.api.dto.ProductDto;
 import restApi.api.entity.Product;
 
-public class ProductMapper {
+@Mapper(componentModel = "spring")
+public interface ProductMapper {
 
-    public static ProductDto toDto(Product product) {
-        if (product == null) return null;
+    ProductDto toDto(Product entity);
 
-        ProductDto dto = new ProductDto();
-        dto.setId(product.getId());
-        dto.setName(product.getName());
-        dto.setPrice(product.getPrice());
-
-        return dto;
-    }
+    Product toEntity(ProductDto dto);
 }
