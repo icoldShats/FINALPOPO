@@ -2,6 +2,7 @@ package com.example.demo.restApi.api.ServiceTest;
 
 import com.example.demo.restApi.api.dto.OrderDto;
 import com.example.demo.restApi.api.service.OrderService;
+import jakarta.transaction.Transactional;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -37,6 +38,7 @@ class OrderServiceTest {
     }
 
     @Test
+    @Transactional
     void deleteTest() {
         OrderDto dto = new OrderDto();
         dto.setOrderDate(LocalDate.now());
