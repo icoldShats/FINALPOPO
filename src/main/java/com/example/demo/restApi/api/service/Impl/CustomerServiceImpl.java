@@ -1,11 +1,13 @@
 package com.example.demo.restApi.api.service.Impl;
 
+import com.example.demo.restApi.api.repository.CustomerRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import com.example.demo.restApi.api.dto.CustomerDto;
 import com.example.demo.restApi.api.entity.Customer;
 import com.example.demo.restApi.api.mapper.CustomerMapper;
-import restApi.api.repository.CustomerRepository;
+import com.example.demo.restApi.api.repository.ProductRepository;
+
 import com.example.demo.restApi.api.service.CustomerService;
 
 import java.util.List;

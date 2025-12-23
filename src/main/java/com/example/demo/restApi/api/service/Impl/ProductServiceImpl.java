@@ -5,7 +5,7 @@ import org.springframework.stereotype.Service;
 import com.example.demo.restApi.api.dto.ProductDto;
 import com.example.demo.restApi.api.entity.Product;
 import com.example.demo.restApi.api.mapper.ProductMapper;
-import restApi.api.repository.ProductRepository;
+import com.example.demo.restApi.api.repository.ProductRepository;
 import com.example.demo.restApi.api.service.ProductService;
 
 import java.util.List;

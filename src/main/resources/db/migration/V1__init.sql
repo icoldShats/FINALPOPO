@@ -7,7 +7,7 @@ CREATE TABLE customers (
 CREATE TABLE products (
                           id BIGSERIAL PRIMARY KEY,
                           name VARCHAR(255) NOT NULL,
-                          price NUMERIC(10,2)
+                          price NUMERIC(10, 2)
 );
 
 CREATE TABLE orders (
