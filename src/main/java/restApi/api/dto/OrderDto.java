@@ -13,9 +13,7 @@ public class OrderDto {
     private Long id;
     private LocalDate orderDate;
 
-    // один клиент
     private Long customerId;
 
-    // много продуктов
     private Set<Long> productIds;
 }

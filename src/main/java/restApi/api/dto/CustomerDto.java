@@ -12,6 +12,5 @@ public class CustomerDto {
     private Long id;
     private String name;
 
-    // список id заказов клиента
     private List<Long> orderIds;
 }
