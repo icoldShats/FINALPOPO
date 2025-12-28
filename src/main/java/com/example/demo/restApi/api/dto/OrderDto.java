@@ -1,5 +1,6 @@
 package com.example.demo.restApi.api.dto;
 
+import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -8,6 +9,7 @@ import java.util.Set;
 
 @Getter
 @Setter
+@Data
 public class OrderDto {
 
     private Long id;
